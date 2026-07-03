@@ -1,5 +1,5 @@
 /* Cheer Squad service worker — offline cache + notification display */
-const CACHE = "cheer-squad-v1";
+const CACHE = "cheer-squad-v2";
 const ASSETS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 
 self.addEventListener("install", (e) => {
